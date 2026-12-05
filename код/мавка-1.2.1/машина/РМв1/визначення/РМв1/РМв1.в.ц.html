@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>/tmp/tmp.hy5QTlMLgS/мавка-1.2.1/машина/РМв1/визначення/РМв1/РМв1.в.ц</title>
+  <style>
+    html, body, pre {
+      margin: 0;
+      font-family: monospace;
+      background: #0d1117;
+    }
+
+    .shiki {
+      padding: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <pre class="shiki github-dark-default" style="background-color:#0d1117;color:#e6edf3" tabindex="0"><code><span class="line"><span style="color:#FF7B72">простір</span><span style="color:#E6EDF3"> РМв1 {</span></span>
+<span class="line"><span style="color:#FF7B72">  стала</span><span style="color:#E6EDF3"> ЗНедійсне = </span><span style="color:#79C0FF">0</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#FF7B72">  стала</span><span style="color:#E6EDF3"> ЗДійсне = </span><span style="color:#79C0FF">1</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#FF7B72">  стала</span><span style="color:#E6EDF3"> ЗЧисло = </span><span style="color:#79C0FF">2</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#FF7B72">  стала</span><span style="color:#E6EDF3"> ЗПредмет = </span><span style="color:#79C0FF">3</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  структура</span><span style="color:#E6EDF3"> Значення {</span></span>
+<span class="line"><span style="color:#E6EDF3">    дані: </span><span style="color:#79C0FF">п64</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    вид: </span><span style="color:#79C0FF">п8</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  структура</span><span style="color:#E6EDF3"> Розширення;</span></span>
+<span class="line"><span style="color:#FF7B72">  структура</span><span style="color:#E6EDF3"> Діяльність;</span></span>
+<span class="line"><span style="color:#FF7B72">  структура</span><span style="color:#E6EDF3"> КористувацькіДані;</span></span>
+<span class="line"><span style="color:#FF7B72">  структура</span><span style="color:#E6EDF3"> Притримувач;</span></span>
+<span class="line"><span style="color:#FF7B72">  структура</span><span style="color:#E6EDF3"> Притримане;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E6EDF3">  визначтип ДіяПередЗнищеннямКористувацькихДаних (Р: *Розширення, к: *КористувацькіДані) -> </span><span style="color:#79C0FF">ніщо</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">  визначтип РіднаДія (Р: *Розширення, д: *Діяльність, р: *Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  структура</span><span style="color:#E6EDF3"> КористувацькіДані {</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р: *Розширення;</span></span>
+<span class="line"><span style="color:#E6EDF3">    км: </span><span style="color:#79C0FF">адреса</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    значення: </span><span style="color:#79C0FF">адреса</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    дія_перед_знищенням: ДіяПередЗнищеннямКористувацькихДаних;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  стала</span><span style="color:#E6EDF3"> КласПредмет = </span><span style="color:#79C0FF">2</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#FF7B72">  стала</span><span style="color:#E6EDF3"> КласДані = </span><span style="color:#79C0FF">8</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#FF7B72">  стала</span><span style="color:#E6EDF3"> КласДія = </span><span style="color:#79C0FF">9</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#FF7B72">  стала</span><span style="color:#E6EDF3"> КласКлас = </span><span style="color:#79C0FF">10</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#FF7B72">  стала</span><span style="color:#E6EDF3"> КласКод = </span><span style="color:#79C0FF">11</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#FF7B72">  стала</span><span style="color:#E6EDF3"> КласМодуль = </span><span style="color:#79C0FF">12</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#FF7B72">  стала</span><span style="color:#E6EDF3"> КласОзнака = </span><span style="color:#79C0FF">13</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#FF7B72">  стала</span><span style="color:#E6EDF3"> КласПараметр = </span><span style="color:#79C0FF">14</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#FF7B72">  стала</span><span style="color:#E6EDF3"> КласПроміжокЧисел = </span><span style="color:#79C0FF">15</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#FF7B72">  стала</span><span style="color:#E6EDF3"> КласСловник = </span><span style="color:#79C0FF">16</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#FF7B72">  стала</span><span style="color:#E6EDF3"> КласСписок = </span><span style="color:#79C0FF">17</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#FF7B72">  стала</span><span style="color:#E6EDF3"> КласТекст = </span><span style="color:#79C0FF">18</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#FF7B72">  стала</span><span style="color:#E6EDF3"> КласЧисло = </span><span style="color:#79C0FF">19</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#8B949E">   // має вернути 0, якщо успіх, 1 якщо падіння, 2 якщо не знайдено що завантажувати в цьому розширенні</span></span>
+<span class="line"><span style="color:#E6EDF3">  визначтип ДіяЗавантаженняБіб (Р: *Розширення, довжина_шляху: </span><span style="color:#79C0FF">природне</span><span style="color:#E6EDF3">, елементи_шляху: *</span><span style="color:#79C0FF">кд</span><span style="color:#E6EDF3">, рез: *Значення) -> </span><span style="color:#79C0FF">ціле</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E6EDF3">  визначтип ДіяПередВидаленнямЗавантажувачаБіб (Р: *Розширення, завантажувач_біб: </span><span style="color:#79C0FF">адреса</span><span style="color:#E6EDF3">, аргумент: </span><span style="color:#79C0FF">адреса</span><span style="color:#E6EDF3">) -> </span><span style="color:#79C0FF">ніщо</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  структура</span><span style="color:#E6EDF3"> Версія {</span></span>
+<span class="line"><span style="color:#E6EDF3">    мажорна: </span><span style="color:#79C0FF">п32</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    мінорна: </span><span style="color:#79C0FF">п32</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    патч: </span><span style="color:#79C0FF">п32</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  структура</span><span style="color:#E6EDF3"> Розширення {</span></span>
+<span class="line"><span style="color:#E6EDF3">    версія: Версія;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E6EDF3">    М: </span><span style="color:#79C0FF">адреса</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    користувацькі_дані_розширення: *КористувацькіДані;</span></span>
+<span class="line"><span style="color:#E6EDF3">    недійсне: Значення;</span></span>
+<span class="line"><span style="color:#E6EDF3">    дійсне: Значення;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E6EDF3">    виділити_памʼять: (я: *Я, розмір: </span><span style="color:#79C0FF">природне</span><span style="color:#E6EDF3">) -> </span><span style="color:#79C0FF">адреса</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    перевиділити_памʼять: (я: *Я, значення: </span><span style="color:#79C0FF">адреса</span><span style="color:#E6EDF3">, новий_розмір: </span><span style="color:#79C0FF">природне</span><span style="color:#E6EDF3">) -> </span><span style="color:#79C0FF">адреса</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    звільнити_памʼять: (я: *Я, значення: </span><span style="color:#79C0FF">адреса</span><span style="color:#E6EDF3">) -> </span><span style="color:#79C0FF">ніщо</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    надрукувати_кд: (я: *Я, значення: </span><span style="color:#79C0FF">кд</span><span style="color:#E6EDF3">) -> </span><span style="color:#79C0FF">ніщо</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    надрукувати_значення: (я: *Я, значення: Значення) -> </span><span style="color:#79C0FF">ніщо</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    створити_притримувач: (я: *Я) -> *Притримувач;</span></span>
+<span class="line"><span style="color:#E6EDF3">    притримати: (я: *Я, притримувач: *Притримувач, значення: Значення) -> *Притримане;</span></span>
+<span class="line"><span style="color:#E6EDF3">    розпакувати_притримане: (я: *Я, притримане: *Притримане) -> Значення;</span></span>
+<span class="line"><span style="color:#E6EDF3">    знищити_притримувач: (я: *Я, притримувач: *Притримувач) -> </span><span style="color:#79C0FF">ніщо</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    створити_користувацькі_дані: (я: *Я, дані: </span><span style="color:#79C0FF">адреса</span><span style="color:#E6EDF3">, дія_перед_знищенням: ДіяПередЗнищеннямКористувацькихДаних) -> *КористувацькіДані;</span></span>
+<span class="line"><span style="color:#E6EDF3">    отримати_значення_користувацьких_даних: (я: *Я, користувацькі_дані: *КористувацькіДані) -> </span><span style="color:#79C0FF">адреса</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    записати_користувацькі_дані_предмету: (я: *Я, значення: Значення, користувацькі_дані: *КористувацькіДані) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    створити_число: (я: *Я, значення: </span><span style="color:#79C0FF">р64</span><span style="color:#E6EDF3">, рез: *Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    створити_текст: (я: *Я, значення: </span><span style="color:#79C0FF">кд</span><span style="color:#E6EDF3">, рез: *Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    створити_текст_без_копіювання: (я: *Я, значення: </span><span style="color:#79C0FF">кд</span><span style="color:#E6EDF3">, рез: *Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    отримати_значення_текста: (я: *Я, значення: Значення) -> </span><span style="color:#79C0FF">кд</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    створити_дію: (я: *Я, назва: Значення, рідна_дія: РіднаДія, рез: *Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    створити_клас: (я: *Я, назва: Значення, предок: Значення, параметри: Значення, дії: Значення, рез: *Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    створити_модуль: (я: *Я, назва: Значення, рез: *Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    створити_список: (я: *Я, вмісткість: </span><span style="color:#79C0FF">природне</span><span style="color:#E6EDF3">, рез: *Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    створити_словник: (я: *Я, рез: *Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    створити_дані: (я: *Я, дані: *</span><span style="color:#79C0FF">п8</span><span style="color:#E6EDF3">, розмір: </span><span style="color:#79C0FF">природне</span><span style="color:#E6EDF3">, рез: *Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    створити_дані_без_копіювання: (я: *Я, дані: *</span><span style="color:#79C0FF">п8</span><span style="color:#E6EDF3">, розмір: </span><span style="color:#79C0FF">природне</span><span style="color:#E6EDF3">, рез: *Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    здійснити: (я: *Я, здійснювач: Значення, значення: Значення, кз: </span><span style="color:#79C0FF">природне</span><span style="color:#E6EDF3">, дз: *Значення, рез: *Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    обробити_падіння: (я: *Я) -> </span><span style="color:#79C0FF">ніщо</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    вимкнути_стан_падіння: (я: *Я) -> </span><span style="color:#79C0FF">ніщо</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    встановити_цикл_подій: (я: *Я, (Р: *Розширення) -> </span><span style="color:#79C0FF">ціле</span><span style="color:#E6EDF3">) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    додати_завантажувач_біб: (я: *Я, дія_завантаження: ДіяЗавантаженняБіб, дія_перед_видаленням: ДіяПередВидаленнямЗавантажувачаБіб, аргумент: </span><span style="color:#79C0FF">адреса</span><span style="color:#E6EDF3">) -> </span><span style="color:#79C0FF">адреса</span><span style="color:#E6EDF3">; </span><span style="color:#8B949E">// вертає адресу завантажувача, яку можна використати для його видалення</span></span>
+<span class="line"><span style="color:#E6EDF3">    видалити_завантажувач_біб: (я: *Я, завантажувач: </span><span style="color:#79C0FF">адреса</span><span style="color:#E6EDF3">) -> </span><span style="color:#79C0FF">ніщо</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    встановити_користувацькі_дані_розширення: (я: *Я, користувацькі_дані: *КористувацькіДані) -> </span><span style="color:#79C0FF">ніщо</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    отримати_користувацькі_дані_розширення: (я: *Я) -> *КористувацькіДані;</span></span>
+<span class="line"><span style="color:#E6EDF3">    знайти_задіяне: (я: *Я, діяльність: *Діяльність, позиція: </span><span style="color:#79C0FF">природне</span><span style="color:#E6EDF3">, назва: Значення, рез: *Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    рівно_клас: (я: *Я, значення: Значення, клас: </span><span style="color:#79C0FF">природне</span><span style="color:#E6EDF3">) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    є_класу: (я: *Я, значення: Значення, клас: </span><span style="color:#79C0FF">природне</span><span style="color:#E6EDF3">) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    є_класу_значення: (я: *Я, значення: Значення, клас: Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3">; </span><span style="color:#8B949E">// "клас" має бути класом! перевка чи це клас не відбувається! якщо передати не клас: поламається!</span></span>
+<span class="line"><span style="color:#E6EDF3">    записати_властивість_модуля: (я: *Я, значення_модуля: Значення, назва: Значення, значення: Значення) -> </span><span style="color:#79C0FF">ніщо</span><span style="color:#E6EDF3">; </span><span style="color:#8B949E">// якщо передати не модуль: поламається! якщо в назву передати не текст: поламається!</span></span>
+<span class="line"><span style="color:#E6EDF3">    відпустити_притримане: (я: *Я, притримувач: *Притримувач, притримане: *Притримане) -> </span><span style="color:#79C0FF">ніщо</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    перекодувати_ю8_в_кд: (я: *Я, значення: </span><span style="color:#79C0FF">ю8</span><span style="color:#E6EDF3">, вихід: *</span><span style="color:#79C0FF">кд</span><span style="color:#E6EDF3">, вихід_позиції_помилки: *</span><span style="color:#79C0FF">природне</span><span style="color:#E6EDF3">) -> </span><span style="color:#79C0FF">ціле</span><span style="color:#E6EDF3">; </span><span style="color:#8B949E">// вертає 0 якщо успіх, інакше код помилки і записує позицію помилки</span></span>
+<span class="line"><span style="color:#E6EDF3">    перекодувати_кд_в_ю8: (я: *Я, значення: </span><span style="color:#79C0FF">кд</span><span style="color:#E6EDF3">, вихід: *</span><span style="color:#79C0FF">ю8</span><span style="color:#E6EDF3">, вихід_позиції_помилки: *</span><span style="color:#79C0FF">природне</span><span style="color:#E6EDF3">) -> </span><span style="color:#79C0FF">ціле</span><span style="color:#E6EDF3">; </span><span style="color:#8B949E">// записує у вихід "нул-термінатед" ю8 значення; вертає 0 якщо успіх, інакше код помилки і записує позицію помилки</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> звільнити(я: *Я, значення: </span><span style="color:#79C0FF">адреса</span><span style="color:#E6EDF3">) {</span></span>
+<span class="line"><span style="color:#E6EDF3">      я.звільнити_памʼять(значення);</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> притримавши(я: *Я, притримувач: *Притримувач, значення: Значення) -> Значення {</span></span>
+<span class="line"><span style="color:#E6EDF3">      я.притримати(притримувач, значення);</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> значення;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> рівно_недійсне(я: *Я, значення: Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> значення.вид == ЗНедійсне;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> рівно_дійсне(я: *Я, значення: Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> значення.вид == ЗДійсне;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> є_числом(я: *Я, значення: Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> значення.вид == ЗЧисло;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> є_предметом(я: *Я, значення: Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> значення.вид == ЗПредмет;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> є_текстом(я: *Я, значення: Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> я.є_класу(значення, КласТекст);</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> є_дією(я: *Я, значення: Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> я.є_класу(значення, КласДія);</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  структура</span><span style="color:#E6EDF3"> Притримувач {</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р: *Розширення;</span></span>
+<span class="line"><span style="color:#E6EDF3">    пм: </span><span style="color:#79C0FF">адреса</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> створити_текст(я: *Я, значення: </span><span style="color:#79C0FF">кд</span><span style="color:#E6EDF3">, рез: *Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">      змінна</span><span style="color:#E6EDF3"> успіх = я.Р.створити_текст(значення, рез);</span></span>
+<span class="line"><span style="color:#FF7B72">      якщо</span><span style="color:#FF7B72"> не</span><span style="color:#E6EDF3"> успіх {</span></span>
+<span class="line"><span style="color:#FF7B72">        вернути</span><span style="color:#FF7B72"> ні</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">      }</span></span>
+<span class="line"><span style="color:#E6EDF3">      я.Р.притримати(я, рез::</span><span style="color:#79C0FF">вміст</span><span style="color:#E6EDF3">);</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#FF7B72"> так</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> створити_текст_без_копіювання(я: *Я, значення: </span><span style="color:#79C0FF">кд</span><span style="color:#E6EDF3">, рез: *Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">      змінна</span><span style="color:#E6EDF3"> успіх = я.Р.створити_текст_без_копіювання(значення, рез);</span></span>
+<span class="line"><span style="color:#FF7B72">      якщо</span><span style="color:#FF7B72"> не</span><span style="color:#E6EDF3"> успіх {</span></span>
+<span class="line"><span style="color:#FF7B72">        вернути</span><span style="color:#FF7B72"> ні</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">      }</span></span>
+<span class="line"><span style="color:#E6EDF3">      я.Р.притримати(я, рез::</span><span style="color:#79C0FF">вміст</span><span style="color:#E6EDF3">);</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#FF7B72"> так</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> створити_дані_без_копіювання(я: *Я, дані: *</span><span style="color:#79C0FF">п8</span><span style="color:#E6EDF3">, розмір: </span><span style="color:#79C0FF">природне</span><span style="color:#E6EDF3">, рез: *Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">      змінна</span><span style="color:#E6EDF3"> успіх = я.Р.створити_дані_без_копіювання(дані, розмір, рез);</span></span>
+<span class="line"><span style="color:#FF7B72">      якщо</span><span style="color:#FF7B72"> не</span><span style="color:#E6EDF3"> успіх {</span></span>
+<span class="line"><span style="color:#FF7B72">        вернути</span><span style="color:#FF7B72"> ні</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">      }</span></span>
+<span class="line"><span style="color:#E6EDF3">      я.Р.притримати(я, рез::</span><span style="color:#79C0FF">вміст</span><span style="color:#E6EDF3">);</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#FF7B72"> так</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> виділити&#x3C;Т>(Р: *Розширення, кількість: </span><span style="color:#79C0FF">природне</span><span style="color:#E6EDF3">) -> *Т {</span></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#E6EDF3"> Р.виділити_памʼять(кількість * Т.розмір) </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Т;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> перевиділити&#x3C;Т>(Р: *Розширення, значення: *Т, нова_кількість: </span><span style="color:#79C0FF">природне</span><span style="color:#E6EDF3">) -> *Т {</span></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#E6EDF3"> Р.перевиділити_памʼять(значення, нова_кількість * Т.розмір) </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Т;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"><span style="color:#E6EDF3">}</span></span></code></pre>
+</body>
+</html>

@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>/tmp/tmp.hy5QTlMLgS/мавка-1.2.1/машина/РМв1/РМв1.ц</title>
+  <style>
+    html, body, pre {
+      margin: 0;
+      font-family: monospace;
+      background: #0d1117;
+    }
+
+    .shiki {
+      padding: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <pre class="shiki github-dark-default" style="background-color:#0d1117;color:#e6edf3" tabindex="0"><code><span class="line"><span style="color:#FF7B72">взяти визначення</span><span style="color:#E6EDF3"> мавка;</span></span>
+<span class="line"><span style="color:#FF7B72">взяти визначення</span><span style="color:#E6EDF3"> РМв1;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">простір</span><span style="color:#E6EDF3"> мавка {</span></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> ЗРЗМ(значення: РМв1::Значення) -> Значення {</span></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#E6EDF3"> Значення { значення.дані </span><span style="color:#FF7B72">як</span><span style="color:#79C0FF"> п64</span><span style="color:#E6EDF3">, значення.вид };</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> ЗМЗР(значення: Значення) -> РМв1::Значення {</span></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#E6EDF3"> РМв1::Значення { значення.дані </span><span style="color:#FF7B72">як</span><span style="color:#79C0FF"> п64</span><span style="color:#E6EDF3">, значення.вид };</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_виділити_памʼять(Р: *РМв1::Розширення, розмір: </span><span style="color:#79C0FF">природне</span><span style="color:#E6EDF3">) -> </span><span style="color:#79C0FF">адреса</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#E6EDF3"> виділити&#x3C;</span><span style="color:#79C0FF">п8</span><span style="color:#E6EDF3">>(Р.М </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Машина, розмір) </span><span style="color:#FF7B72">як</span><span style="color:#79C0FF"> адреса</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_перевиділити_памʼять(Р: *РМв1::Розширення, значення: </span><span style="color:#79C0FF">адреса</span><span style="color:#E6EDF3">, новий_розмір: </span><span style="color:#79C0FF">природне</span><span style="color:#E6EDF3">) -> </span><span style="color:#79C0FF">адреса</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#E6EDF3"> перевиділити&#x3C;</span><span style="color:#79C0FF">п8</span><span style="color:#E6EDF3">>(Р.М </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Машина, значення </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *</span><span style="color:#79C0FF">п8</span><span style="color:#E6EDF3">, новий_розмір) </span><span style="color:#FF7B72">як</span><span style="color:#79C0FF"> адреса</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_звільнити_памʼять(Р: *РМв1::Розширення, значення: </span><span style="color:#79C0FF">адреса</span><span style="color:#E6EDF3">) -> </span><span style="color:#79C0FF">ніщо</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#E6EDF3">    звільнити(Р.М </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Машина, значення);</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_надрукувати_кд(Р: *РМв1::Розширення, значення: </span><span style="color:#79C0FF">кд</span><span style="color:#E6EDF3">) {</span></span>
+<span class="line"><span style="color:#E6EDF3">    надрукувати_кд(Р.М </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Машина, значення);</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_надрукувати_значення(Р: *РМв1::Розширення, значення: РМв1::Значення) {</span></span>
+<span class="line"><span style="color:#E6EDF3">    надрукувати_значення(Р.М </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Машина, ЗРЗМ(значення), </span><span style="color:#79C0FF">0</span><span style="color:#E6EDF3">, </span><span style="color:#79C0FF">0</span><span style="color:#E6EDF3">);</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_створити_притримувач(я: *РМв1::Розширення) -> *РМв1::Притримувач {</span></span>
+<span class="line"><span style="color:#FF7B72">    стала</span><span style="color:#E6EDF3"> М = я.М </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Машина;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> п = виділити&#x3C;РМв1::Притримувач>(М, </span><span style="color:#79C0FF">1</span><span style="color:#E6EDF3">);</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E6EDF3">    п.Р = я;</span></span>
+<span class="line"><span style="color:#E6EDF3">    п.пм = створити_притримувач(М);</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#E6EDF3"> п;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_притримати(Р: *РМв1::Розширення, притримувач: *РМв1::Притримувач, значення: РМв1::Значення) -> *РМв1::Притримане {</span></span>
+<span class="line"><span style="color:#FF7B72">    стала</span><span style="color:#E6EDF3"> М = Р.М </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Машина;</span></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> зм = ЗРЗМ(значення);</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> зм.вид != ЗПредмет {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#FF7B72"> пусто</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#E6EDF3"> притримати(М, притримувач.пм </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Притримувач, зм.дані </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Предмет) </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *РМв1::Притримане;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_розпакувати_притримане(Р: *РМв1::Розширення, притримане: *РМв1::Притримане) -> РМв1::Значення {</span></span>
+<span class="line"><span style="color:#FF7B72">    стала</span><span style="color:#E6EDF3"> М = Р.М </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Машина;</span></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#E6EDF3"> ЗМЗР(ПРЕДМЕТ((притримане </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Притриманий).предмет));</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_знищити_притримувач(я: *РМв1::Розширення, притримувач: *РМв1::Притримувач) -> </span><span style="color:#79C0FF">ніщо</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">    стала</span><span style="color:#E6EDF3"> М = я.М </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Машина;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E6EDF3">    знищити_притримувач(М, притримувач.пм </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Притримувач);</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E6EDF3">    звільнити(М, притримувач);</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> дія_перед_знищенням_користувацьких_даних_мавки(М: *Машина, користувацькі_дані: *КористувацькіДані) {</span></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> к = користувацькі_дані.значення </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *РМв1::КористувацькіДані;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E6EDF3">    к.дія_перед_знищенням(к.Р, к);</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E6EDF3">    звільнити(М, к);</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_створити_користувацькі_дані(я: *РМв1::Розширення, дані: </span><span style="color:#79C0FF">адреса</span><span style="color:#E6EDF3">, дія_перед_знищенням: РМв1::ДіяПередЗнищеннямКористувацькихДаних) -> *РМв1::КористувацькіДані {</span></span>
+<span class="line"><span style="color:#FF7B72">    стала</span><span style="color:#E6EDF3"> М = я.М </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Машина;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> к = виділити&#x3C;РМв1::КористувацькіДані>(М, </span><span style="color:#79C0FF">1</span><span style="color:#E6EDF3">);</span></span>
+<span class="line"><span style="color:#E6EDF3">    к.Р = я;</span></span>
+<span class="line"><span style="color:#E6EDF3">    к.км = створити_користувацькі_дані(М, к, дія_перед_знищенням_користувацьких_даних_мавки);</span></span>
+<span class="line"><span style="color:#E6EDF3">    к.значення = дані;</span></span>
+<span class="line"><span style="color:#E6EDF3">    к.дія_перед_знищенням = дія_перед_знищенням;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#E6EDF3"> к;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_отримати_значення_користувацьких_даних(Р: *РМв1::Розширення, користувацькі_дані: *РМв1::КористувацькіДані) -> </span><span style="color:#79C0FF">адреса</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#E6EDF3"> користувацькі_дані.значення;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_записати_користувацькі_дані_предмету(я: *РМв1::Розширення, значення: РМв1::Значення, користувацькі_дані: *РМв1::КористувацькіДані) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> зм = ЗРЗМ(значення);</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> зм.вид != ЗПредмет {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#FF7B72"> ні</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> п = зм.дані </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Предмет;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> п.користувацькі_дані != </span><span style="color:#FF7B72">пусто</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#FF7B72"> ні</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E6EDF3">    п.користувацькі_дані = користувацькі_дані.км </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *КористувацькіДані;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#FF7B72"> так</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_створити_число(я: *РМв1::Розширення, значення: </span><span style="color:#79C0FF">р64</span><span style="color:#E6EDF3">, рез: *РМв1::Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#E6EDF3">    рез::</span><span style="color:#79C0FF">вміст</span><span style="color:#E6EDF3"> = ЗМЗР(ЧИСЛО(значення));</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#FF7B72"> так</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_створити_текст(я: *РМв1::Розширення, значення: </span><span style="color:#79C0FF">кд</span><span style="color:#E6EDF3">, рез: *РМв1::Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#E6EDF3">    рез::</span><span style="color:#79C0FF">вміст</span><span style="color:#E6EDF3"> = ЗМЗР(ПРЕДМЕТ(створити_текст(я.М </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Машина, значення)));</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#FF7B72"> так</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_створити_текст_без_копіювання(я: *РМв1::Розширення, значення: </span><span style="color:#79C0FF">кд</span><span style="color:#E6EDF3">, рез: *РМв1::Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#E6EDF3">    рез::</span><span style="color:#79C0FF">вміст</span><span style="color:#E6EDF3"> = ЗМЗР(ПРЕДМЕТ(створити_текст_без_копіювання(</span></span>
+<span class="line"><span style="color:#E6EDF3">      я.М </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Машина,</span></span>
+<span class="line"><span style="color:#E6EDF3">      значення.розмір,</span></span>
+<span class="line"><span style="color:#E6EDF3">      значення.дані</span></span>
+<span class="line"><span style="color:#E6EDF3">    )));</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#FF7B72"> так</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_отримати_значення_текста(Р: *РМв1::Розширення, значення: РМв1::Значення) -> </span><span style="color:#79C0FF">кд</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#E6EDF3"> (ЗРЗМ(значення).дані </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Предмет </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *ПредметТексту).значення;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  структура</span><span style="color:#E6EDF3"> КДРДРМв1 {</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р: *РМв1::Розширення;</span></span>
+<span class="line"><span style="color:#E6EDF3">    рідна_дія: РМв1::РіднаДія;</span></span>
+<span class="line"><span style="color:#E6EDF3">    додаткові_користувацькі_дані: *РМв1::КористувацькіДані;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> дія_перед_знищенням_КДРДРМв1(М: *Машина, користувацькі_дані: *КористувацькіДані) {</span></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> корд = користувацькі_дані.значення </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *КДРДРМв1;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> корд.додаткові_користувацькі_дані != </span><span style="color:#FF7B72">пусто</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#8B949E">      // ...</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E6EDF3">    звільнити(М, корд);</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> рідна_дія_РМв1(</span></span>
+<span class="line"><span style="color:#E6EDF3">    М: *Машина,</span></span>
+<span class="line"><span style="color:#E6EDF3">    діяльність: *Діяльність,</span></span>
+<span class="line"><span style="color:#E6EDF3">  ) -> ЗначенняАбоСтанПадіння {</span></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> дкд = діяльність.предмет_дії.додаткові_користувацькі_дані;</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> дкд == </span><span style="color:#FF7B72">пусто</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> НЕДІЙСНЕ; </span><span style="color:#8B949E">// щось пішло не так, вбудована помилка</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> корд = дкд.значення </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *КДРДРМв1;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> рез: РМв1::Значення;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> успіх = корд.рідна_дія(корд.Р, діяльність </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *РМв1::Діяльність, рез::</span><span style="color:#79C0FF">адреса</span><span style="color:#E6EDF3">);</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#FF7B72"> не</span><span style="color:#E6EDF3"> успіх {</span></span>
+<span class="line"><span style="color:#E6EDF3">      увімкнути_стан_падіння(</span></span>
+<span class="line"><span style="color:#E6EDF3">        М,</span></span>
+<span class="line"><span style="color:#E6EDF3">        ЗРЗМ(рез),</span></span>
+<span class="line"><span style="color:#E6EDF3">        Місцезнаходження { </span><span style="color:#FF7B72">пусто</span><span style="color:#E6EDF3">, </span><span style="color:#79C0FF">0</span><span style="color:#E6EDF3"> }</span></span>
+<span class="line"><span style="color:#E6EDF3">      );</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> НЕДІЙСНЕ;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#E6EDF3"> НЕДІЙСНЕ;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_створити_дію(я: *РМв1::Розширення, назва: РМв1::Значення, рідна_дія: РМв1::РіднаДія, рез: *РМв1::Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">    стала</span><span style="color:#E6EDF3"> М = я.М </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Машина;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> назва_пт: *ПредметТексту = </span><span style="color:#FF7B72">пусто</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> змн = ЗРЗМ(назва);</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> змн.вид != ЗНедійсне {</span></span>
+<span class="line"><span style="color:#E6EDF3">      назва_пт = змн.дані </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Предмет </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *ПредметТексту;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> д = створити_рідну_дію(</span></span>
+<span class="line"><span style="color:#E6EDF3">      М,</span></span>
+<span class="line"><span style="color:#E6EDF3">      назва_пт,</span></span>
+<span class="line"><span style="color:#E6EDF3">      М.пустий_список,</span></span>
+<span class="line"><span style="color:#FF7B72">      пусто</span><span style="color:#E6EDF3">,</span></span>
+<span class="line"><span style="color:#E6EDF3">      рідна_дія_РМв1,</span></span>
+<span class="line"><span style="color:#FF7B72">      пусто</span><span style="color:#E6EDF3">,</span></span>
+<span class="line"><span style="color:#E6EDF3">    );</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E6EDF3">    рез::</span><span style="color:#79C0FF">вміст</span><span style="color:#E6EDF3"> = ЗМЗР(ПРЕДМЕТ(д));</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> корд = виділити&#x3C;КДРДРМв1>(М, </span><span style="color:#79C0FF">1</span><span style="color:#E6EDF3">);</span></span>
+<span class="line"><span style="color:#E6EDF3">    корд.Р = я;</span></span>
+<span class="line"><span style="color:#E6EDF3">    корд.рідна_дія = рідна_дія;</span></span>
+<span class="line"><span style="color:#E6EDF3">    корд.додаткові_користувацькі_дані = </span><span style="color:#FF7B72">пусто</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E6EDF3">    д.додаткові_користувацькі_дані = створити_користувацькі_дані(</span></span>
+<span class="line"><span style="color:#E6EDF3">      М,</span></span>
+<span class="line"><span style="color:#E6EDF3">      корд,</span></span>
+<span class="line"><span style="color:#E6EDF3">      дія_перед_знищенням_КДРДРМв1,</span></span>
+<span class="line"><span style="color:#E6EDF3">    );</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#FF7B72"> так</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_створити_клас(я: *РМв1::Розширення, назва: РМв1::Значення, предок: РМв1::Значення, ознаки: РМв1::Значення, дії: РМв1::Значення, рез: *РМв1::Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">    стала</span><span style="color:#E6EDF3"> М = я.М </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Машина;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> назва_пт: *ПредметТексту = </span><span style="color:#FF7B72">пусто</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> змн = ЗРЗМ(назва);</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> змн.вид != ЗНедійсне {</span></span>
+<span class="line"><span style="color:#E6EDF3">      назва_пт = змн.дані </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Предмет </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *ПредметТексту;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> к = створити_клас(</span></span>
+<span class="line"><span style="color:#E6EDF3">      М,</span></span>
+<span class="line"><span style="color:#E6EDF3">      назва_пт,</span></span>
+<span class="line"><span style="color:#E6EDF3">      М.пустий_список,</span></span>
+<span class="line"><span style="color:#E6EDF3">    );</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#8B949E">    // потім: доробити ознаки і дії</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E6EDF3">    рез::</span><span style="color:#79C0FF">вміст</span><span style="color:#E6EDF3"> = ЗМЗР(ПРЕДМЕТ(к));</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#FF7B72"> так</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_створити_модуль(я: *РМв1::Розширення, назва: РМв1::Значення, рез: *РМв1::Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">    стала</span><span style="color:#E6EDF3"> М = я.М </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Машина;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> пртн: *ПредметТексту = </span><span style="color:#FF7B72">пусто</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> змн = ЗРЗМ(назва);</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> змн.вид == ЗНедійсне {</span></span>
+<span class="line"><span style="color:#E6EDF3">    } </span><span style="color:#FF7B72">інакше</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#E6EDF3">      пртн = змн.дані </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Предмет </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *ПредметТексту;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E6EDF3">    рез::</span><span style="color:#79C0FF">вміст</span><span style="color:#E6EDF3"> = ЗМЗР(ПРЕДМЕТ(створити_модуль(</span></span>
+<span class="line"><span style="color:#E6EDF3">      М,</span></span>
+<span class="line"><span style="color:#E6EDF3">      пртн,</span></span>
+<span class="line"><span style="color:#E6EDF3">    )));</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#FF7B72"> так</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_створити_список(Р: *РМв1::Розширення, вмісткість: </span><span style="color:#79C0FF">природне</span><span style="color:#E6EDF3">, рез: *РМв1::Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#E6EDF3">    рез::</span><span style="color:#79C0FF">вміст</span><span style="color:#E6EDF3"> = ЗМЗР(ПРЕДМЕТ(створити_список(Р.М </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Машина, вмісткість)));</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#FF7B72"> так</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_створити_словник(Р: *РМв1::Розширення, рез: *РМв1::Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#E6EDF3">    рез::</span><span style="color:#79C0FF">вміст</span><span style="color:#E6EDF3"> = ЗМЗР(ПРЕДМЕТ(створити_словник(Р.М </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Машина)));</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#FF7B72"> так</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_створити_дані(Р: *РМв1::Розширення, дані: *</span><span style="color:#79C0FF">п8</span><span style="color:#E6EDF3">, розмір: </span><span style="color:#79C0FF">природне</span><span style="color:#E6EDF3">, рез: *РМв1::Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#E6EDF3">    рез::</span><span style="color:#79C0FF">вміст</span><span style="color:#E6EDF3"> = ЗМЗР(ПРЕДМЕТ(створити_дані(Р.М </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Машина, розмір, дані)));</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#FF7B72"> так</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_створити_дані_без_копіювання(Р: *РМв1::Розширення, дані: *</span><span style="color:#79C0FF">п8</span><span style="color:#E6EDF3">, розмір: </span><span style="color:#79C0FF">природне</span><span style="color:#E6EDF3">, рез: *РМв1::Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#E6EDF3">    рез::</span><span style="color:#79C0FF">вміст</span><span style="color:#E6EDF3"> = ЗМЗР(ПРЕДМЕТ(створити_дані_без_копіювання(</span></span>
+<span class="line"><span style="color:#E6EDF3">      Р.М </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Машина,</span></span>
+<span class="line"><span style="color:#E6EDF3">      розмір,</span></span>
+<span class="line"><span style="color:#E6EDF3">      дані</span></span>
+<span class="line"><span style="color:#E6EDF3">    )));</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#FF7B72"> так</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_здійснити(Р: *РМв1::Розширення, здійснювач: РМв1::Значення, значення: РМв1::Значення, кз: </span><span style="color:#79C0FF">природне</span><span style="color:#E6EDF3">, дз: *РМв1::Значення, рез: *РМв1::Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">    стала</span><span style="color:#E6EDF3"> М = Р.М </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Машина;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> задм = виділити&#x3C;Значення>(М, кз);</span></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> п: </span><span style="color:#79C0FF">природне</span><span style="color:#E6EDF3"> = </span><span style="color:#79C0FF">0</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#FF7B72">    поки</span><span style="color:#E6EDF3"> п &#x3C; кз {</span></span>
+<span class="line"><span style="color:#E6EDF3">      задм[п] = ЗРЗМ(дз[п]);</span></span>
+<span class="line"><span style="color:#E6EDF3">      п += </span><span style="color:#79C0FF">1</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E6EDF3">    рез::</span><span style="color:#79C0FF">вміст</span><span style="color:#E6EDF3"> = ЗМЗР(здійснити(</span></span>
+<span class="line"><span style="color:#E6EDF3">      М,</span></span>
+<span class="line"><span style="color:#E6EDF3">      ЗРЗМ(здійснювач),</span></span>
+<span class="line"><span style="color:#E6EDF3">      ЗРЗМ(значення),</span></span>
+<span class="line"><span style="color:#E6EDF3">      Задіяні {</span></span>
+<span class="line"><span style="color:#E6EDF3">        ВидЗадіяних2,</span></span>
+<span class="line"><span style="color:#79C0FF">        п32</span><span style="color:#E6EDF3">(кз),</span></span>
+<span class="line"><span style="color:#E6EDF3">        задм,</span></span>
+<span class="line"><span style="color:#79C0FF">        0</span><span style="color:#E6EDF3">,</span></span>
+<span class="line"><span style="color:#E6EDF3">      },</span></span>
+<span class="line"><span style="color:#E6EDF3">      Місцезнаходження { </span><span style="color:#FF7B72">пусто</span><span style="color:#E6EDF3">, </span><span style="color:#79C0FF">0</span><span style="color:#E6EDF3"> },</span></span>
+<span class="line"><span style="color:#E6EDF3">    ));</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> М.стан_падіння {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#FF7B72"> ні</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#FF7B72"> так</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_обробити_падіння(Р: *РМв1::Розширення) {</span></span>
+<span class="line"><span style="color:#FF7B72">    стала</span><span style="color:#E6EDF3"> М = Р.М </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Машина;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> інформація_падіння: ІнформаціяПадіння;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> отримати_інформацію_падіння(М, інформація_падіння::</span><span style="color:#79C0FF">адреса</span><span style="color:#E6EDF3">) {</span></span>
+<span class="line"><span style="color:#E6EDF3">      М.налаштування.обробник_падінь(</span></span>
+<span class="line"><span style="color:#E6EDF3">        М,</span></span>
+<span class="line"><span style="color:#E6EDF3">        інформація_падіння</span></span>
+<span class="line"><span style="color:#E6EDF3">      );</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_вимкнути_стан_падіння(Р: *РМв1::Розширення) {</span></span>
+<span class="line"><span style="color:#E6EDF3">    вимкнути_стан_падіння(Р.М </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Машина);</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  структура</span><span style="color:#E6EDF3"> АргументЦиклуПодій {</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р: *РМв1::Розширення;</span></span>
+<span class="line"><span style="color:#E6EDF3">    цикл_подій: (Р: *РМв1::Розширення) -> </span><span style="color:#79C0FF">ціле</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> машина_цикл_подій(М: *Машина, аргумент: </span><span style="color:#79C0FF">адреса</span><span style="color:#E6EDF3">) -> </span><span style="color:#79C0FF">ціле</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> а = аргумент </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *АргументЦиклуПодій;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#E6EDF3"> а.цикл_подій(а.Р);</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_встановити_цикл_подій(Р: *РМв1::Розширення, цикл_подій: (Р: *РМв1::Розширення) -> </span><span style="color:#79C0FF">ціле</span><span style="color:#E6EDF3">) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">    стала</span><span style="color:#E6EDF3"> М = Р.М </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Машина;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> М.цикл_подій != </span><span style="color:#FF7B72">пусто</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#FF7B72"> ні</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> а = виділити&#x3C;АргументЦиклуПодій>(М, </span><span style="color:#79C0FF">1</span><span style="color:#E6EDF3">);</span></span>
+<span class="line"><span style="color:#E6EDF3">    а.Р = Р;</span></span>
+<span class="line"><span style="color:#E6EDF3">    а.цикл_подій = цикл_подій;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E6EDF3">    М.цикл_подій = машина_цикл_подій;</span></span>
+<span class="line"><span style="color:#E6EDF3">    М.аргумент_циклу_подій = а;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#FF7B72"> так</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  структура</span><span style="color:#E6EDF3"> АргументЗавантажувачаБіб {</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р: *РМв1::Розширення;</span></span>
+<span class="line"><span style="color:#E6EDF3">    дія_завантаження: РМв1::ДіяЗавантаженняБіб;</span></span>
+<span class="line"><span style="color:#E6EDF3">    дія_перед_видаленням: РМв1::ДіяПередВидаленнямЗавантажувачаБіб;</span></span>
+<span class="line"><span style="color:#E6EDF3">    аргумент: </span><span style="color:#79C0FF">адреса</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> дія_завантаження_біб(М: *Машина, завантажувач_біб: *ЗавантажувачБіб, довжина_шляху: </span><span style="color:#79C0FF">природне</span><span style="color:#E6EDF3">, елементи_шляху: *</span><span style="color:#79C0FF">кд</span><span style="color:#E6EDF3">, рез: *Значення) -> </span><span style="color:#79C0FF">ціле</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> аргумент = завантажувач_біб.аргумент </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *АргументЗавантажувачаБіб;</span></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> рез_р: РМв1::Значення;</span></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> код_помилки: </span><span style="color:#79C0FF">ціле</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    код_помилки = аргумент.дія_завантаження(</span></span>
+<span class="line"><span style="color:#E6EDF3">      аргумент.Р,</span></span>
+<span class="line"><span style="color:#E6EDF3">      довжина_шляху,</span></span>
+<span class="line"><span style="color:#E6EDF3">      елементи_шляху,</span></span>
+<span class="line"><span style="color:#E6EDF3">      рез_р::</span><span style="color:#79C0FF">адреса</span></span>
+<span class="line"><span style="color:#E6EDF3">    );</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> код_помилки == </span><span style="color:#79C0FF">0</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#E6EDF3">      рез::</span><span style="color:#79C0FF">вміст</span><span style="color:#E6EDF3"> = ЗРЗМ(рез_р);</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#79C0FF"> 0</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> код_помилки == </span><span style="color:#79C0FF">1</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">      якщо</span><span style="color:#FF7B72"> не</span><span style="color:#E6EDF3"> М.стан_падіння {</span></span>
+<span class="line"><span style="color:#E6EDF3">        увімкнути_стан_падіння(</span></span>
+<span class="line"><span style="color:#E6EDF3">          М,</span></span>
+<span class="line"><span style="color:#E6EDF3">          ЗРЗМ(рез_р),</span></span>
+<span class="line"><span style="color:#E6EDF3">          Місцезнаходження { </span><span style="color:#FF7B72">пусто</span><span style="color:#E6EDF3">, </span><span style="color:#79C0FF">0</span><span style="color:#E6EDF3"> }</span></span>
+<span class="line"><span style="color:#E6EDF3">        );</span></span>
+<span class="line"><span style="color:#E6EDF3">      }</span></span>
+<span class="line"><span style="color:#E6EDF3">      рез::</span><span style="color:#79C0FF">вміст</span><span style="color:#E6EDF3"> = ЗРЗМ(рез_р);</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#79C0FF"> 1</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> код_помилки == </span><span style="color:#79C0FF">2</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#79C0FF"> 2</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#79C0FF"> 3</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> дія_перед_видаленням_завантажувача_біб(М: *Машина, завантажувач_біб: *ЗавантажувачБіб) {</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> завантажувач_біб.аргумент == </span><span style="color:#FF7B72">пусто</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> аргумент = завантажувач_біб.аргумент </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *АргументЗавантажувачаБіб;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> аргумент.дія_перед_видаленням != </span><span style="color:#FF7B72">пусто</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#E6EDF3">      аргумент.дія_перед_видаленням(аргумент.Р, завантажувач_біб.аргумент, аргумент.аргумент);</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E6EDF3">    звільнити(М, аргумент);</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_додати_завантажувач_біб(Р: *РМв1::Розширення, дія_завантаження: РМв1::ДіяЗавантаженняБіб, дія_перед_видаленням: РМв1::ДіяПередВидаленнямЗавантажувачаБіб, аргумент: </span><span style="color:#79C0FF">адреса</span><span style="color:#E6EDF3">) -> </span><span style="color:#79C0FF">адреса</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">    стала</span><span style="color:#E6EDF3"> М = Р.М </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Машина;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> аргумент_завантажувача_біб = виділити&#x3C;АргументЗавантажувачаБіб>(М, </span><span style="color:#79C0FF">1</span><span style="color:#E6EDF3">);</span></span>
+<span class="line"><span style="color:#E6EDF3">    аргумент_завантажувача_біб.Р = Р;</span></span>
+<span class="line"><span style="color:#E6EDF3">    аргумент_завантажувача_біб.дія_завантаження = дія_завантаження;</span></span>
+<span class="line"><span style="color:#E6EDF3">    аргумент_завантажувача_біб.дія_перед_видаленням = дія_перед_видаленням;</span></span>
+<span class="line"><span style="color:#E6EDF3">    аргумент_завантажувача_біб.аргумент = аргумент;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E6EDF3">    М.завантажувачі_біб.покласти(М, ЗавантажувачБіб {</span></span>
+<span class="line"><span style="color:#E6EDF3">      .дія_завантаження = дія_завантаження_біб,</span></span>
+<span class="line"><span style="color:#E6EDF3">      .дія_перед_видаленням = дія_перед_видаленням_завантажувача_біб,</span></span>
+<span class="line"><span style="color:#E6EDF3">      .аргумент = аргумент_завантажувача_біб,</span></span>
+<span class="line"><span style="color:#E6EDF3">    });</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#E6EDF3"> аргумент_завантажувача_біб;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_видалити_завантажувач_біб(Р: *РМв1::Розширення, завантажувач: </span><span style="color:#79C0FF">адреса</span><span style="color:#E6EDF3">) {</span></span>
+<span class="line"><span style="color:#FF7B72">    стала</span><span style="color:#E6EDF3"> М = Р.М </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Машина;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> п: </span><span style="color:#79C0FF">природне</span><span style="color:#E6EDF3"> = </span><span style="color:#79C0FF">0</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#FF7B72">    поки</span><span style="color:#E6EDF3"> п &#x3C; М.завантажувачі_біб.розмір {</span></span>
+<span class="line"><span style="color:#FF7B72">      якщо</span><span style="color:#E6EDF3"> М.завантажувачі_біб.дані[п].аргумент == завантажувач {</span></span>
+<span class="line"><span style="color:#E6EDF3">        М.завантажувачі_біб.дані[п].дія_перед_видаленням(М, М.завантажувачі_біб.дані[п]::</span><span style="color:#79C0FF">адреса</span><span style="color:#E6EDF3">);</span></span>
+<span class="line"><span style="color:#E6EDF3">        М.завантажувачі_біб.дані[п] = ЗавантажувачБіб { </span><span style="color:#FF7B72">пусто</span><span style="color:#E6EDF3">, </span><span style="color:#FF7B72">пусто</span><span style="color:#E6EDF3">, </span><span style="color:#FF7B72">пусто</span><span style="color:#E6EDF3"> };</span></span>
+<span class="line"><span style="color:#FF7B72">        вернути</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">      }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E6EDF3">      п += </span><span style="color:#79C0FF">1</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_встановити_користувацькі_дані_розширення(Р: *РМв1::Розширення, користувацькі_дані: *РМв1::КористувацькіДані) {</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.користувацькі_дані_розширення = користувацькі_дані;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_отримати_користувацькі_дані_розширення(Р: *РМв1::Розширення) -> *РМв1::КористувацькіДані {</span></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#E6EDF3"> Р.користувацькі_дані_розширення;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_знайти_задіяне(Р: *РМв1::Розширення, діяльність: *РМв1::Діяльність, позиція: </span><span style="color:#79C0FF">природне</span><span style="color:#E6EDF3">, назва: РМв1::Значення, рез: *РМв1::Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">    стала</span><span style="color:#E6EDF3"> М = Р.М </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Машина;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> пртн: *ПредметТексту = </span><span style="color:#FF7B72">пусто</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> змн = ЗРЗМ(назва);</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> змн.вид == ЗПредмет {</span></span>
+<span class="line"><span style="color:#E6EDF3">      пртн = змн.дані </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Предмет </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *ПредметТексту;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> резм: Значення;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> успіх = знайти_задіяне(</span></span>
+<span class="line"><span style="color:#E6EDF3">      М,</span></span>
+<span class="line"><span style="color:#E6EDF3">      (діяльність </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Діяльність).задіяні,</span></span>
+<span class="line"><span style="color:#79C0FF">      п32</span><span style="color:#E6EDF3">(позиція),</span></span>
+<span class="line"><span style="color:#E6EDF3">      пртн,</span></span>
+<span class="line"><span style="color:#E6EDF3">      резм::</span><span style="color:#79C0FF">адреса</span></span>
+<span class="line"><span style="color:#E6EDF3">    );</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E6EDF3">    рез::</span><span style="color:#79C0FF">вміст</span><span style="color:#E6EDF3"> = ЗМЗР(резм);</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#E6EDF3"> успіх;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_рівно_клас(Р: *РМв1::Розширення, значення: РМв1::Значення, клас: </span><span style="color:#79C0FF">природне</span><span style="color:#E6EDF3">) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">    стала</span><span style="color:#E6EDF3"> М = Р.М </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Машина;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> зм = ЗРЗМ(значення);</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> зм.вид != ЗПредмет {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#FF7B72"> ні</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> предмет = зм.дані </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Предмет;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> клас == РМв1::КласПредмет {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> предмет == М.клас_Предмет;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> клас == РМв1::КласДані {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> предмет == М.клас_Дані;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> клас == РМв1::КласДія {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> предмет == М.клас_Дія;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> клас == РМв1::КласКлас {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> предмет == М.клас_Клас;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> клас == РМв1::КласКод {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> предмет == М.клас_Код;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> клас == РМв1::КласМодуль {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> предмет == М.клас_Модуль;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> клас == РМв1::КласОзнака {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> предмет == М.клас_Ознака;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> клас == РМв1::КласПараметр {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> предмет == М.клас_Параметр;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> клас == РМв1::КласПроміжокЧисел {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> предмет == М.клас_ПроміжокЧисел;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> клас == РМв1::КласСловник {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> предмет == М.клас_Словник;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> клас == РМв1::КласСписок {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> предмет == М.клас_Список;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> клас == РМв1::КласТекст {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> предмет == М.клас_Текст;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> клас == РМв1::КласЧисло {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> предмет == М.клас_Число;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#FF7B72"> ні</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_є_класу(Р: *РМв1::Розширення, значення: РМв1::Значення, клас: </span><span style="color:#79C0FF">природне</span><span style="color:#E6EDF3">) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">    стала</span><span style="color:#E6EDF3"> М = Р.М </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Машина;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> зм = ЗРЗМ(значення);</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> зм.вид == ЗЧисло {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> клас == РМв1::КласЧисло;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> зм.вид != ЗПредмет {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#FF7B72"> ні</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> предмет = зм.дані </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Предмет;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> клас == РМв1::КласПредмет {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> перевірити_чи_предмет_є(М, предмет, М.клас_Предмет);</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> клас == РМв1::КласДані {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> перевірити_чи_предмет_є(М, предмет, М.клас_Дані);</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> клас == РМв1::КласДія {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> перевірити_чи_предмет_є(М, предмет, М.клас_Дія);</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> клас == РМв1::КласКлас {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> перевірити_чи_предмет_є(М, предмет, М.клас_Клас);</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> клас == РМв1::КласКод {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> перевірити_чи_предмет_є(М, предмет, М.клас_Код);</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> клас == РМв1::КласМодуль {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> перевірити_чи_предмет_є(М, предмет, М.клас_Модуль);</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> клас == РМв1::КласОзнака {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> перевірити_чи_предмет_є(М, предмет, М.клас_Ознака);</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> клас == РМв1::КласПараметр {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> перевірити_чи_предмет_є(М, предмет, М.клас_Параметр);</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> клас == РМв1::КласПроміжокЧисел {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> перевірити_чи_предмет_є(М, предмет, М.клас_ПроміжокЧисел);</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> клас == РМв1::КласСловник {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> перевірити_чи_предмет_є(М, предмет, М.клас_Словник);</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> клас == РМв1::КласСписок {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> перевірити_чи_предмет_є(М, предмет, М.клас_Список);</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> клас == РМв1::КласТекст {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> перевірити_чи_предмет_є(М, предмет, М.клас_Текст);</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> клас == РМв1::КласЧисло {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> перевірити_чи_предмет_є(М, предмет, М.клас_Число);</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#FF7B72"> ні</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_є_класу_значення(Р: *РМв1::Розширення, значення: РМв1::Значення, клас: РМв1::Значення) -> </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">    стала</span><span style="color:#E6EDF3"> М = Р.М </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Машина;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> зм = ЗРЗМ(значення);</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> зм.вид == ЗЧисло {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#E6EDF3"> ЗРЗМ(клас).дані </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Предмет </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *ПредметКласу == М.клас_Число;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#E6EDF3"> зм.вид != ЗПредмет {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#FF7B72"> ні</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#E6EDF3"> перевірити_чи_предмет_є(М, зм.дані </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Предмет, ЗРЗМ(клас).дані </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Предмет </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *ПредметКласу);</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_записати_властивість_модуля(Р: *РМв1::Розширення, значення_модуля: РМв1::Значення, назва: РМв1::Значення, значення: РМв1::Значення) {</span></span>
+<span class="line"><span style="color:#FF7B72">    стала</span><span style="color:#E6EDF3"> М = Р.М </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Машина;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E6EDF3">    записати_властивість_модуля(</span></span>
+<span class="line"><span style="color:#E6EDF3">      М,</span></span>
+<span class="line"><span style="color:#E6EDF3">      ЗРЗМ(значення_модуля).дані </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Предмет </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *ПредметМодуля,</span></span>
+<span class="line"><span style="color:#E6EDF3">      ЗРЗМ(назва).дані </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Предмет </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *ПредметТексту,</span></span>
+<span class="line"><span style="color:#E6EDF3">      ЗРЗМ(значення),</span></span>
+<span class="line"><span style="color:#E6EDF3">    );</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_відпустити_притримане(Р: *РМв1::Розширення, притримувач: *РМв1::Притримувач, притримане: *РМв1::Притримане) {</span></span>
+<span class="line"><span style="color:#FF7B72">    стала</span><span style="color:#E6EDF3"> М = Р.М </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Машина;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E6EDF3">    відпустити_притриманий(</span></span>
+<span class="line"><span style="color:#E6EDF3">      М,</span></span>
+<span class="line"><span style="color:#E6EDF3">      притримувач.пм </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Притримувач,</span></span>
+<span class="line"><span style="color:#E6EDF3">      притримане </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Притриманий,</span></span>
+<span class="line"><span style="color:#E6EDF3">    );</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_перекодувати_ю8_в_кд(Р: *РМв1::Розширення, значення: </span><span style="color:#79C0FF">ю8</span><span style="color:#E6EDF3">, вихід: *</span><span style="color:#79C0FF">кд</span><span style="color:#E6EDF3">, вихід_позиції_помилки: *</span><span style="color:#79C0FF">природне</span><span style="color:#E6EDF3">) -> </span><span style="color:#79C0FF">ціле</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">    стала</span><span style="color:#E6EDF3"> М = Р.М </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Машина;</span></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> успіх: </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E6EDF3">    успіх = перекодувати_ю8_в_кд(</span></span>
+<span class="line"><span style="color:#E6EDF3">      М,</span></span>
+<span class="line"><span style="color:#E6EDF3">      значення,</span></span>
+<span class="line"><span style="color:#E6EDF3">      вихід,</span></span>
+<span class="line"><span style="color:#E6EDF3">      вихід_позиції_помилки,</span></span>
+<span class="line"><span style="color:#E6EDF3">    );</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#FF7B72"> не</span><span style="color:#E6EDF3"> успіх {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#79C0FF"> 1</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#79C0FF"> 0</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  внутрішня</span><span style="color:#FF7B72"> дія</span><span style="color:#E6EDF3"> РМв1_Розширення_перекодувати_кд_в_ю8(Р: *РМв1::Розширення, значення: </span><span style="color:#79C0FF">кд</span><span style="color:#E6EDF3">, вихід: *</span><span style="color:#79C0FF">ю8</span><span style="color:#E6EDF3">, вихід_позиції_помилки: *</span><span style="color:#79C0FF">природне</span><span style="color:#E6EDF3">) -> </span><span style="color:#79C0FF">ціле</span><span style="color:#E6EDF3"> {</span></span>
+<span class="line"><span style="color:#FF7B72">    стала</span><span style="color:#E6EDF3"> М = Р.М </span><span style="color:#FF7B72">як</span><span style="color:#E6EDF3"> *Машина;</span></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> успіх: </span><span style="color:#79C0FF">логічне</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E6EDF3">    успіх = перекодувати_кд_в_ю8(</span></span>
+<span class="line"><span style="color:#E6EDF3">      М,</span></span>
+<span class="line"><span style="color:#E6EDF3">      значення,</span></span>
+<span class="line"><span style="color:#E6EDF3">      вихід,</span></span>
+<span class="line"><span style="color:#E6EDF3">      вихід_позиції_помилки,</span></span>
+<span class="line"><span style="color:#E6EDF3">    );</span></span>
+<span class="line"><span style="color:#FF7B72">    якщо</span><span style="color:#FF7B72"> не</span><span style="color:#E6EDF3"> успіх {</span></span>
+<span class="line"><span style="color:#FF7B72">      вернути</span><span style="color:#79C0FF"> 1</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#79C0FF"> 0</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  дія</span><span style="color:#E6EDF3"> створити_РМв1(М: *Машина) -> *РМв1::Розширення {</span></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> Р = виділити&#x3C;РМв1::Розширення>(М, </span><span style="color:#79C0FF">1</span><span style="color:#E6EDF3">);</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E6EDF3">    Р.версія = РМв1::Версія {</span></span>
+<span class="line"><span style="color:#E6EDF3">      .мажорна = </span><span style="color:#79C0FF">1</span><span style="color:#E6EDF3">,</span></span>
+<span class="line"><span style="color:#E6EDF3">      .мінорна = </span><span style="color:#79C0FF">0</span><span style="color:#E6EDF3">,</span></span>
+<span class="line"><span style="color:#E6EDF3">      .патч = </span><span style="color:#79C0FF">0</span><span style="color:#E6EDF3">,</span></span>
+<span class="line"><span style="color:#E6EDF3">    };</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E6EDF3">    Р.М = М;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.користувацькі_дані_розширення = </span><span style="color:#FF7B72">пусто</span><span style="color:#E6EDF3">;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.недійсне = ЗМЗР(НЕДІЙСНЕ);</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.дійсне = ЗМЗР(ДІЙСНЕ);</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E6EDF3">    Р.виділити_памʼять = РМв1_Розширення_виділити_памʼять;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.перевиділити_памʼять = РМв1_Розширення_перевиділити_памʼять;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.звільнити_памʼять = РМв1_Розширення_звільнити_памʼять;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.надрукувати_кд = РМв1_Розширення_надрукувати_кд;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.надрукувати_значення = РМв1_Розширення_надрукувати_значення;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.створити_притримувач = РМв1_Розширення_створити_притримувач;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.притримати = РМв1_Розширення_притримати;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.розпакувати_притримане = РМв1_Розширення_розпакувати_притримане;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.знищити_притримувач = РМв1_Розширення_знищити_притримувач;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.створити_користувацькі_дані = РМв1_Розширення_створити_користувацькі_дані;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.отримати_значення_користувацьких_даних = РМв1_Розширення_отримати_значення_користувацьких_даних;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.записати_користувацькі_дані_предмету = РМв1_Розширення_записати_користувацькі_дані_предмету;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.створити_число = РМв1_Розширення_створити_число;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.створити_текст = РМв1_Розширення_створити_текст;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.створити_текст_без_копіювання = РМв1_Розширення_створити_текст_без_копіювання;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.отримати_значення_текста = РМв1_Розширення_отримати_значення_текста;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.створити_дію = РМв1_Розширення_створити_дію;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.створити_клас = РМв1_Розширення_створити_клас;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.створити_модуль = РМв1_Розширення_створити_модуль;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.створити_список = РМв1_Розширення_створити_список;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.створити_словник = РМв1_Розширення_створити_словник;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.створити_дані = РМв1_Розширення_створити_дані;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.створити_дані_без_копіювання = РМв1_Розширення_створити_дані_без_копіювання;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.здійснити = РМв1_Розширення_здійснити;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.обробити_падіння = РМв1_Розширення_обробити_падіння;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.вимкнути_стан_падіння = РМв1_Розширення_вимкнути_стан_падіння;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.встановити_цикл_подій = РМв1_Розширення_встановити_цикл_подій;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.додати_завантажувач_біб = РМв1_Розширення_додати_завантажувач_біб;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.видалити_завантажувач_біб = РМв1_Розширення_видалити_завантажувач_біб;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.встановити_користувацькі_дані_розширення = РМв1_Розширення_встановити_користувацькі_дані_розширення;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.отримати_користувацькі_дані_розширення = РМв1_Розширення_отримати_користувацькі_дані_розширення;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.знайти_задіяне = РМв1_Розширення_знайти_задіяне;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.рівно_клас = РМв1_Розширення_рівно_клас;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.є_класу = РМв1_Розширення_є_класу;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.є_класу_значення = РМв1_Розширення_є_класу_значення;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.записати_властивість_модуля = РМв1_Розширення_записати_властивість_модуля;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.відпустити_притримане = РМв1_Розширення_відпустити_притримане;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.перекодувати_ю8_в_кд = РМв1_Розширення_перекодувати_ю8_в_кд;</span></span>
+<span class="line"><span style="color:#E6EDF3">    Р.перекодувати_кд_в_ю8 = РМв1_Розширення_перекодувати_кд_в_ю8;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#E6EDF3"> Р;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">  дія</span><span style="color:#E6EDF3"> завантажити_РМв1(М: *Машина, шлях: *ПредметТексту, назва_символа: *ПредметТексту) -> ЗначенняАбоСтанПадіння {</span></span>
+<span class="line"><span style="color:#FF7B72">    змінна</span><span style="color:#E6EDF3"> Р = створити_РМв1(М);</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E6EDF3">    М.налаштування.завантажити_РМв1(М, Р, шлях, назва_символа);</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#FF7B72">    вернути</span><span style="color:#E6EDF3"> НЕДІЙСНЕ;</span></span>
+<span class="line"><span style="color:#E6EDF3">  }</span></span>
+<span class="line"><span style="color:#E6EDF3">}</span></span></code></pre>
+</body>
+</html>
