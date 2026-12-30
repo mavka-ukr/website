@@ -5,6 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Дійсність</title>
 
+    <link rel="icon" type="image/png" href="./ресурси/дія.чорна.png" />
+    <link
+      rel="icon"
+      sizes="any"
+      type="image/svg+xml"
+      href="./ресурси/дія.чорна.svg"
+    />
+
     <style>
       html {
         --d-color: white;
@@ -46,6 +54,47 @@
         height: auto;
       }
     </style>
+
+    <script>
+      (function () {
+        const ICONS = {
+          light: {
+            png: "./ресурси/дія.чорна.png",
+            svg: "./ресурси/дія.чорна.svg",
+          },
+          dark: {
+            png: "./ресурси/дія.біла.png",
+            svg: "./ресурси/дія.біла.svg",
+          },
+        };
+
+        const darkQuery = window.matchMedia("(prefers-color-scheme: dark)");
+
+        const iconLinks = [...document.querySelectorAll('link[rel~="icon"]')];
+
+        function setFavicon(mode) {
+          iconLinks.forEach((link) => {
+            const isSvg =
+              link.type === "image/svg+xml" ||
+              (link.getAttribute("href") || "").endsWith(".svg");
+            const next = ICONS[mode][isSvg ? "svg" : "png"];
+            if (next) link.href = next;
+          });
+        }
+
+        setFavicon(darkQuery.matches ? "dark" : "light");
+
+        if (darkQuery.addEventListener) {
+          darkQuery.addEventListener("change", (e) =>
+            setFavicon(e.matches ? "dark" : "light"),
+          );
+        } else {
+          darkQuery.addListener((e) =>
+            setFavicon(e.matches ? "dark" : "light"),
+          );
+        }
+      })();
+    </script>
   </head>
   <body>
     <div class="Diysnist">
@@ -329,7 +378,7 @@
         <i>ніщо</i>
         (<i>все</i> складається з <i>нічого</i>).
         <br />
-        Якщо ж продовжувити нескінченно, то отримаємо, що <i>все</i>
+        Якщо ж продовжувати нескінченно, то отримаємо, що <i>все</i>
         <strong>Можливе</strong>.
         <br />
         Між цим <strong>Неможливим</strong> (<i>ніщо</i>) і
